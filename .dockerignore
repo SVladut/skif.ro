@@ -1,0 +1,8 @@
+**
+!package.json
+!scripts/
+!data/
+!locales/
+!public/
+!src/
+!nginx.conf.template

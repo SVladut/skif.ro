@@ -1,0 +1,57 @@
+[
+  {
+    "id": "rezultate-mondial-skif-2026",
+    "date": "2026-12-18",
+    "category": "international",
+    "image": "arena",
+    "title": {
+      "ro": "Rezultatele Mondialului SKIF de la Antalya",
+      "en": "Results from the SKIF World Championship in Antalya"
+    },
+    "summary": {
+      "ro": "Organizatorii au publicat clasamentele pe categorii și bilanțul pe medalii pentru ediția a 15-a.",
+      "en": "The organisers have published the category rankings and medal standings for the 15th edition."
+    },
+    "body": {
+      "ro": "Campionatul Mondial SKIF s-a desfășurat în perioada 9–15 noiembrie 2026 la Antalya. Rezultatele oficiale acoperă probele individuale și pe echipe de Kata, Kumite și Yakusoku Kumite. Clasamentele și bilanțul pe medalii sunt disponibile pe site-ul organizatorilor.",
+      "en": "The SKIF World Championship took place in Antalya from 9 to 15 November 2026. Official results cover individual and team Kata, Kumite and Yakusoku Kumite events. Rankings and medal standings are available on the organisers’ website."
+    },
+    "source": "https://skif2026.org/general-information/15th-skif-world-championship-official-results-medal-standings/"
+  },
+  {
+    "id": "seminarul-skif-tokyo-2027",
+    "date": "2026-12-18",
+    "category": "seminar",
+    "title": {
+      "ro": "SKIF anunță seminarul de la Tokyo pentru 2027",
+      "en": "SKIF announces its 2027 Tokyo seminar"
+    },
+    "summary": {
+      "ro": "Programul include clase tehnice, sesiuni pentru arbitri și examene Dan.",
+      "en": "The programme includes technical classes, referee clinics and Dan examinations."
+    },
+    "body": {
+      "ro": "Sediul central SKIF a programat seminarul internațional în perioada 19–21 martie 2027, la Omori Sports Centre din Tokyo. Termenul de înscriere comunicat este 28 februarie 2027. Consultă anunțul organizatorului pentru condițiile de participare și programul preliminar.",
+      "en": "SKIF headquarters has scheduled the international seminar for 19–21 March 2027 at the Omori Sports Centre in Tokyo. The published registration deadline is 28 February 2027. See the organiser’s announcement for eligibility and the preliminary schedule."
+    },
+    "source": "https://www.skifworld.com/2027-SKIF-International-Seminar.php"
+  },
+  {
+    "id": "arhiva-cupa-romaniei-2026",
+    "date": "2026-12-18",
+    "category": "national",
+    "title": {
+      "ro": "Cupa României 2026, în arhiva competițiilor",
+      "en": "The 2026 Romanian Cup joins the competition archive"
+    },
+    "summary": {
+      "ro": "Informațiile despre ediția de la Făgăraș rămân accesibile în arhivă.",
+      "en": "Information about the Făgăraș edition remains available in the archive."
+    },
+    "body": {
+      "ro": "Ediția Cupei României la Karate Shotokan SKI s-a desfășurat la Făgăraș pe 14 noiembrie 2026. Pagina competiției păstrează programul de înscriere și documentele publicate de organizatori.",
+      "en": "The Romanian Shotokan Karate SKI Cup took place in Făgăraș on 14 November 2026. The competition page retains the registration schedule and the documents made available by the organisers."
+    },
+    "source": "https://www.karateprograms.com/competitii/135"
+  }
+]

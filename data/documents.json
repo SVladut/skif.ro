@@ -1,0 +1,39 @@
+[
+  {
+    "id": "calendar-frk-2026",
+    "category": "official",
+    "updated": "2026-09-05",
+    "file": "/assets/documents/calendar-frk-2026.pdf",
+    "size": 363173,
+    "title": {
+      "ro": "Calendarul competițional FRK 2026",
+      "en": "Romanian Karate Federation calendar 2026"
+    },
+    "source": "https://frkarate.ro/wp-content/uploads/2026/09/FRK-CALENDAR-COMP_2026-ACTUALIZAT-05.09.2026.pdf"
+  },
+  {
+    "id": "regulament-skief",
+    "category": "rules",
+    "language": "ro",
+    "title": {
+      "ro": "Regulament competițional SKIEF",
+      "en": "SKIEF Competition Rules"
+    },
+    "source": "https://www.skief-referee.com/",
+    "url": "https://www.skief-referee.com/?action=get_file&id=5&resource_link_id=3b",
+    "file": "/assets/documents/regulament-skief.pdf",
+    "size": 1436599
+  },
+  {
+    "id": "invitatie-cupa-2026",
+    "category": "official",
+    "language": "ro",
+    "file": "/assets/documents/cupa-romaniei-2026.pdf",
+    "size": 312304,
+    "title": {
+      "ro": "Invitație – Cupa României Shotokan SKI 2026",
+      "en": "Invitation – Romanian Shotokan SKI Cup 2026"
+    },
+    "source": "https://www.karateprograms.com/competitii/135"
+  }
+]

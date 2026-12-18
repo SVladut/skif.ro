@@ -1,0 +1,105 @@
+[
+  {
+    "id": "dojo",
+    "file": "Shotokan Karate Academy.jpg",
+    "author": "Roshan Upadhyaya",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": {
+      "ro": "Fotografie de grup la un stagiu Shotokan",
+      "en": "Group photograph at a Shotokan training camp"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Shotokan_Karate_Academy.jpg",
+    "width": 1100,
+    "height": 512
+  },
+  {
+    "id": "hero",
+    "file": "JKA 2014 Karate 2.jpg",
+    "author": "Douglas Paul Perkins",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": {
+      "ro": "Doi sportivi Shotokan pe tatami la turneul JKA din Tokyo",
+      "en": "Two Shotokan karateka on the mat at the JKA tournament in Tokyo"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:JKA_2014_Karate_2.jpg",
+    "inGallery": false,
+    "width": 1440,
+    "height": 1100
+  },
+  {
+    "id": "kihon",
+    "file": "Naka Tatsuya Sensei.jpg",
+    "author": "Firas Bessadok",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": {
+      "ro": "Instructorul Shotokan Tatsuya Naka în karategi",
+      "en": "Shotokan instructor Tatsuya Naka in a karategi"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Naka_Tatsuya_Sensei.jpg",
+    "width": 850,
+    "height": 567
+  },
+  {
+    "id": "kata",
+    "file": "Kata Enpi.jpg",
+    "author": "SureEquation605",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": {
+      "ro": "Un sportiv japonez în timpul unui salt din kata Enpi",
+      "en": "A Japanese athlete performing a jump in the kata Enpi"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Kata_Enpi.jpg",
+    "inGallery": true,
+    "width": 550,
+    "height": 545
+  },
+  {
+    "id": "kumite",
+    "file": "JKA 2014 Karate 2.jpg",
+    "author": "Douglas Paul Perkins",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": {
+      "ro": "Doi sportivi se confruntă într-o probă de kumite Shotokan",
+      "en": "Two athletes face each other in a Shotokan kumite event"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:JKA_2014_Karate_2.jpg",
+    "inGallery": true,
+    "width": 900,
+    "height": 789
+  },
+  {
+    "id": "practice",
+    "file": "Shotokan Karate.jpg",
+    "author": "Roshan Upadhyaya",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": {
+      "ro": "Ceremonie de premiere la un stagiu Shotokan",
+      "en": "Award ceremony at a Shotokan training camp"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:Shotokan_Karate.jpg",
+    "inGallery": true,
+    "width": 850,
+    "height": 394
+  },
+  {
+    "id": "arena",
+    "file": "JKA 2014 Karate 3.jpg",
+    "author": "Douglas Paul Perkins",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "alt": {
+      "ro": "Sală de competiții Shotokan la turneul național JKA din Tokyo",
+      "en": "Shotokan competition arena at the JKA national tournament in Tokyo"
+    },
+    "source": "https://commons.wikimedia.org/wiki/File:JKA_2014_Karate_3.jpg",
+    "inGallery": true,
+    "width": 1050,
+    "height": 788
+  }
+]

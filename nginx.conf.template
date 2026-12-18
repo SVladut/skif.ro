@@ -1,0 +1,18 @@
+map $uri $not_found {
+    default /404.html;
+    ~^/en/ /en/404.html;
+}
+
+server {
+    listen ${PORT};
+    root /srv/skif;
+    index index.html;
+    absolute_redirect off;
+    charset utf-8;
+
+    error_page 403 404 =404 $not_found;
+
+    location ~ \.ics$ {
+        default_type text/calendar;
+    }
+}

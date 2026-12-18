@@ -1,0 +1,26 @@
+{
+  "clubs": [
+    {
+      "id": "dojo-demonstrativ",
+      "name": {
+        "ro": "Dojo demonstrativ",
+        "en": "Demo dojo"
+      },
+      "county": "brasov",
+      "city": "Brașov",
+      "description": {
+        "ro": "Înregistrare pentru verificarea directorului.",
+        "en": "Sample entry for testing the directory."
+      },
+      "coordinates": [
+        45.65,
+        25.6
+      ],
+      "schedule": {
+        "ro": "Program demonstrativ",
+        "en": "Sample schedule"
+      }
+    }
+  ],
+  "events": []
+}

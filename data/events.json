@@ -1,0 +1,134 @@
+[
+  {
+    "id": "seminar-international-tokyo-2027",
+    "start": "2027-03-19",
+    "end": "2027-03-21",
+    "type": "seminar",
+    "scope": "international",
+    "city": {
+      "ro": "Tokyo, Japonia",
+      "en": "Tokyo, Japan"
+    },
+    "venue": "Omori Sports Centre",
+    "address": "2-2-5 Omori-honcho, Ota City",
+    "source": "https://www.skifworld.com/2027-SKIF-International-Seminar.php",
+    "registration": "https://www.skifworld.com/2027-SKIF-International-Seminar.php",
+    "registrationDeadline": "2027-02-28",
+    "title": {
+      "ro": "Seminarul internațional SKIF",
+      "en": "SKIF International Seminar"
+    },
+    "summary": {
+      "ro": "Trei zile de pregătire tehnică, arbitraj și examene Dan la Tokyo, organizate de sediul central SKIF.",
+      "en": "Three days of technical training, referee clinics and Dan examinations in Tokyo, organised by SKIF headquarters."
+    }
+  },
+  {
+    "id": "cupa-romaniei-fagaras-2026",
+    "start": "2026-11-14",
+    "type": "competition",
+    "scope": "national",
+    "city": {
+      "ro": "Făgăraș, Brașov",
+      "en": "Făgăraș, Brașov"
+    },
+    "venue": "Colegiul Național „Doamna Stanca”",
+    "source": "https://www.karateprograms.com/competitii/135",
+    "documents": [
+      "calendar-frk-2026",
+      "invitatie-cupa-2026"
+    ],
+    "title": {
+      "ro": "Cupa României la Karate Shotokan SKI",
+      "en": "Romanian Shotokan Karate SKI Cup"
+    },
+    "summary": {
+      "ro": "Competiție națională de Karate Shotokan SKI înscrisă în calendarul Federației Române de Karate.",
+      "en": "National Shotokan Karate SKI competition listed in the Romanian Karate Federation calendar."
+    }
+  },
+  {
+    "id": "campionatul-mondial-antalya-2026",
+    "start": "2026-11-09",
+    "end": "2026-11-15",
+    "type": "competition",
+    "scope": "international",
+    "city": {
+      "ro": "Antalya, Turcia",
+      "en": "Antalya, Türkiye"
+    },
+    "source": "https://skif2026.org/general-information/15th-skif-world-championship-official-results-medal-standings/",
+    "title": {
+      "ro": "Campionatul Mondial SKIF",
+      "en": "SKIF World Championship"
+    },
+    "summary": {
+      "ro": "Ediția a 15-a a Campionatului Mondial SKIF, cu probe individuale și pe echipe.",
+      "en": "The 15th SKIF World Championship, with individual and team events."
+    }
+  },
+  {
+    "id": "campionatul-national-fagaras-2026",
+    "start": "2026-05-23",
+    "type": "competition",
+    "scope": "national",
+    "city": {
+      "ro": "Făgăraș, Brașov",
+      "en": "Făgăraș, Brașov"
+    },
+    "venue": "Colegiul Național „Doamna Stanca”",
+    "source": "https://www.karateprograms.com/competitii/106",
+    "title": {
+      "ro": "Campionatul Național SKI Tradițional",
+      "en": "Traditional SKI National Championship"
+    },
+    "summary": {
+      "ro": "Competiția națională SKI Tradițional găzduită la Făgăraș.",
+      "en": "Traditional SKI national competition hosted in Făgăraș."
+    }
+  },
+  {
+    "scope": "international",
+    "city": {
+      "ro": "Igea Marina, Italia",
+      "en": "Igea Marina, Italy"
+    },
+    "venue": "Palazzetto dello Sport",
+    "registrationDeadline": "2027-09-10",
+    "id": "stagiu-tehnic-skief-italia-2027",
+    "start": "2027-09-17",
+    "end": "2027-09-19",
+    "type": "training",
+    "source": "https://www.skieventi.it/eventodettaglio.php?cCodSaw=IT_000_NAZ_SKI_ITALIA&cFlaTco=C&cNusTaw=00242213",
+    "title": {
+      "ro": "Stagiul tehnic SKIEF în Italia",
+      "en": "SKIEF technical camp in Italy"
+    },
+    "summary": {
+      "ro": "Stagiu internațional SKIEF găzduit de SKI-I la Igea Marina. Organizatorul publică programul și detaliile de înscriere.",
+      "en": "International SKIEF camp hosted by SKI-I in Igea Marina. The organiser publishes the programme and registration details."
+    }
+  },
+  {
+    "scope": "international",
+    "city": {
+      "ro": "Igea Marina, Italia",
+      "en": "Igea Marina, Italy"
+    },
+    "venue": "Palazzetto dello Sport",
+    "registrationDeadline": "2027-09-10",
+    "id": "stagiu-arbitri-skief-italia-2027",
+    "start": "2027-09-15",
+    "end": "2027-09-16",
+    "type": "seminar",
+    "source": "https://www.artimotorie.it/eventodettaglio.php?cCodSaw=IT_000_NAZ_SKI_ITALIA&cFlaTco=C&cNusTaw=00242212&global_platform=SKII",
+    "title": {
+      "ro": "Seminarul SKIEF pentru arbitri",
+      "en": "SKIEF referee clinic"
+    },
+    "summary": {
+      "ro": "Curs de arbitraj găzduit de SKI-I înaintea stagiului tehnic european de la Igea Marina.",
+      "en": "Referee clinic hosted by SKI-I before the European technical camp in Igea Marina."
+    }
+  }
+]

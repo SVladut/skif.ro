@@ -1,0 +1,15 @@
+FROM node:24-alpine AS build
+WORKDIR /app
+COPY package.json ./
+COPY scripts/ scripts/
+COPY data/ data/
+COPY locales/ locales/
+COPY public/ public/
+COPY src/ src/
+RUN npm run build
+
+FROM nginx:stable-alpine
+ENV PORT=10000
+COPY nginx.conf.template /etc/nginx/templates/default.conf.template
+COPY --from=build /app/dist/ /srv/skif/
+EXPOSE 10000
